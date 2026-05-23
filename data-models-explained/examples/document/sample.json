@@ -1,0 +1,26 @@
+{
+    "customer": {
+      "id": "c123",
+      "name": "Alice",
+      "email": "alice@example.com",
+      "orders": [
+        {
+          "order_id": "o456",
+          "date": "2026-05-23",
+          "total": 149.99,
+          "items": [
+            {
+              "product": "laptop stand",
+              "price": 49.99,
+              "quantity": 1
+            },
+            {
+              "product": "wireless mouse",
+              "price": 29.99,
+              "quantity": 2
+            }
+          ]
+        }
+      ]
+    }
+  }
